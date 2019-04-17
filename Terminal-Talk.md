@@ -43,9 +43,9 @@ Adding Nice design
 Checking if they're available or not
 
     if(fp==NULL){
-	printf("TERMINAL ttys000 NOT ONLINE\n");
+	    printf("TERMINAL ttys000 NOT ONLINE\n");
     }else{
-	printf("TERMINAL ttys000 ONLINE\n");
+	    printf("TERMINAL ttys000 ONLINE\n");
     }
     etc ....
 Removing NICE design, and printing newline
