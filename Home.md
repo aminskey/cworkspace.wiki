@@ -1,0 +1,8 @@
+# Welcome to the C-workspace wiki!
+
+## A Little About Me
+###    How I'm Learning C
+I'm Learning C from a book called:  The C Programming Language Second Edition. The book Has lots of exercises,
+most of them are in my GitHub repository
+
+## My Projects
