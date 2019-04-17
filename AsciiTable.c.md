@@ -2,6 +2,9 @@
 
 ## How it Works
 
+The program opens another screen, and it prints the Ascii Characters, if you press F10 or fn F10
+then the program shows the extended ascii characters.
+
 ### What is Happening: Overview
 L7. I initiate stdscr using initscr();
       
