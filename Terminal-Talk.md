@@ -1,4 +1,4 @@
-# Terminal Talk
+# Terminal Chatting command
 
 ## Purpose
 The Purpose is to talk to other terminals on the system, max 6.
