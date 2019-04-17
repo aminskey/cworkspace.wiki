@@ -6,9 +6,13 @@ I'm Learning C from a book called:  The C Programming Language Second Edition. T
 most of them are in my GitHub repository. The book talks about very important things about the language f.x.
 
 Ternary operators
+
 if-else
+
 bitwise operators
+
 Input and output
+
 etc..
 
 ## My Projects
