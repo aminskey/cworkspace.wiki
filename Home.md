@@ -5,6 +5,10 @@
 I'm Learning C from a book called:  The C Programming Language Second Edition. The book Has lots of exercises,
 most of them are in my GitHub repository. 
 
+### What I am currently working on
+I am working on pointers and how to use them
+
+
 ***
 The book talks about very important things about the language f.x.
 
