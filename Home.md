@@ -3,7 +3,13 @@
 ## A Little About Me
 ###    How I'm Learning C
 I'm Learning C from a book called:  The C Programming Language Second Edition. The book Has lots of exercises,
-most of them are in my GitHub repository
+most of them are in my GitHub repository. The book talks about very important things about the language f.x.
+
+Ternary operators
+if-else
+bitwise operators
+Input and output
+etc..
 
 ## My Projects
 [Ascii Table](https://github.com/aminskey/cworkspace/wiki/AsciiTable.c)
